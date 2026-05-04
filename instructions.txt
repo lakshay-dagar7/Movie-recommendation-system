@@ -1,0 +1,13 @@
+first run scam.py on new terminal like
+python scam.py
+
+then activate api and run backend like
+uvicorn main:app --reload
+put this in the browser
+http://127.0.0.1:8000/health
+
+then on another terminal run 
+streamlit run app.py
+
+but if the .venv is not activated first activate it by
+.\venv\Scripts\Activate.ps1
